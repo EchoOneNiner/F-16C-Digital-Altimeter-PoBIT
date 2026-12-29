@@ -1,3 +1,5 @@
+**[Join my Discord](https://discord.com/invite/Rv9mefpuxU)**
+
 # F-16C Digital Altimeter for the PoBIT F-16V
 
 A mod for DCS World. It makes the digital altimeter of the PoBIT F-16V look and work closer to the real one.
