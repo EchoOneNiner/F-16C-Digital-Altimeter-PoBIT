@@ -1,4 +1,4 @@
-**[Join my Discord](https://discord.com/invite/Rv9mefpuxU)**
+**[Join Echo's Falcon Works Discord](https://discord.com/invite/Rv9mefpuxU)**
 
 # F-16C Digital Altimeter for the PoBIT F-16V
 
